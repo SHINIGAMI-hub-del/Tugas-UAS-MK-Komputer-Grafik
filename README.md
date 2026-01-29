@@ -1,1 +1,2 @@
-# Tugas-UAS-MK-Komputer-Grafik
+FHARID FIKRI SYAHPUTRA.HS
+23146093
